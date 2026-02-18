@@ -1,5 +1,5 @@
 function nombre(){
-    return "brandon";
+    return "brandon sanchez";
 }
 
 console.log (nombre());
